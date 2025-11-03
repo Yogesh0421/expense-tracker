@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  width: clamp(320px,95%,900px);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+  color: #1e293b;
+}
+
+.balance {
+  font-weight: 600;
+  color: #003049;
+  margin-bottom: 1.5rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.income-btn {
+  background: #437057;
+}
+
+.income-btn:hover {
+  background: #15803d;
+}
+
+.expense-btn {
+  background: #dc2626;
+}
+
+.expense-btn:hover {
+  background: #b91c1c;
+}
+
+.clear-btn {
+  background: #6b7280;
+  width: 100%;
+  margin-top: 15px;
+}
+
+.clear-btn:hover {
+  background: #4b5563;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+}
+
+th {
+  background: #f1f5f9;
+}
+
+td {
+  color: #111827;
+}
+
+td.type-income {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+td.type-expense {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.delete-btn {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+
+@media(max-width:560px){
+  .input-row {
+    flex-direction: column;
+  }
+  .container{
+    padding: 1rem;
+  }
+
+  th, td {
+  padding: 5px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.8rem;
+}
+}
+

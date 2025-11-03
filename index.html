@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💵 Expense Tracker</h1>
+    <p class="balance">Current Balance: ₹<span id="balance">0</span></p>
+
+    <form id="transaction-form">
+      <div class="input-row">
+        <input type="text" id="description" placeholder="Description" required />
+        <input type="number" id="amount" placeholder="Amount" required />
+      </div>
+      <div class="button-row">
+        <button type="button" id="income-btn" class="income-btn">Add Income</button>
+        <button type="button" id="expense-btn" class="expense-btn">Add Expense</button>
+      </div>
+    </form>
+
+    <table id="transaction-table">
+      <thead>
+        <tr>
+          <th>Description</th>
+          <th>Amount</th>
+          <th>Type</th>
+          <th>Balance After</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="transaction-body"></tbody>
+    </table>
+
+    <button id="clear-btn" class="clear-btn">🧹 Clear All</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
